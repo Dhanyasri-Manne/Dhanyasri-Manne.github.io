@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dhanyasri Manne — Senior Software Engineer</title>
+  <meta name="description" content="Dhanyasri Manne — Senior Software Engineer at John Deere, Pune. Python automation, full-stack apps, AI/RAG systems, DevOps & infrastructure." />
+  <meta name="author" content="Dhanyasri Manne" />
+  <meta property="og:title" content="Dhanyasri Manne — Senior Software Engineer" />
+  <meta property="og:description" content="Python-powered automation, full-stack applications and AI-integrated systems that generate measurable business impact." />
+  <meta property="og:image" content="assets/dhanyasri.jpg" />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0a0c0f" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230a0c0f'/><text x='50%' y='58%' text-anchor='middle' font-family='monospace' font-size='26' font-weight='700' fill='%236ef2c0'>dm_</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============ BOOT SEQUENCE ============ -->
+  <div id="boot" aria-hidden="true">
+    <div class="boot-inner">
+      <pre id="boot-log"></pre>
+      <div class="boot-bar"><span id="boot-fill"></span></div>
+      <p class="boot-skip">press any key or click to skip</p>
+    </div>
+  </div>
+
+  <div id="progress"><span></span></div>
+  <div id="glow" aria-hidden="true"></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav">
+    <a href="#top" class="logo mono">dm<span class="acc">@</span>pune<span class="dim">:~$</span><span class="caret"></span></a>
+    <nav class="nav-links mono" aria-label="Primary">
+      <a href="#metrics">metrics</a>
+      <a href="#experience">experience</a>
+      <a href="#projects">projects</a>
+      <a href="#stack">stack</a>
+      <a href="#shell">shell</a>
+      <a href="#offduty">off-duty</a>
+      <a href="#contact">contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="chip-btn mono" id="tldr-btn" title="30-second recruiter view">⚡ 30s view</button>
+      <button class="chip-btn mono" id="palette-btn" title="Command palette">⌘K</button>
+      <button class="icon-btn" id="theme-btn" aria-label="Toggle theme" title="Toggle theme">
+        <svg class="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero container">
+      <div class="hero-text">
+        <div class="status mono">
+          <span class="pulse"></span> online · Pune, Maharashtra · <span id="clock">--:--</span> IST
+        </div>
+        <p class="greet mono"><span id="greet-word">Hello</span><span class="dim">, I'm</span></p>
+        <h1 class="name">Dhanyasri <span class="grad">Manne</span></h1>
+        <p class="role mono"><span class="acc">&gt;</span> <span id="typed"></span><span class="caret"></span></p>
+        <p class="summary">
+          Creative problem-solver and collaborative Software Engineer with 2+ years of experience transforming complex technical
+          challenges into elegant, scalable solutions. Combines strong programmatic thinking with a passion for team-driven development,
+          delivering Python-powered automation, full-stack applications, and AI-integrated systems that generate measurable business impact.
+        </p>
+        <div class="cta">
+          <a href="#projects" class="btn primary mono">./explore --projects</a>
+          <a href="assets/Dhanyasri-Manne-Resume.pdf" class="btn mono" download>↓ resume.pdf</a>
+          <a href="https://github.com/Dhanyasri-Manne" target="_blank" rel="noopener" class="icon-link" aria-label="GitHub">
+            <svg viewBox="0 0 24 24"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.1 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/dhanyasri-manne-814280247" target="_blank" rel="noopener" class="icon-link" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6h.1c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.5H3.6V9h3.5v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></svg>
+          </a>
+        </div>
+        <p class="hint mono dim">tip: press <kbd>⌘</kbd>/<kbd>Ctrl</kbd>+<kbd>K</kbd> to jump anywhere · or try the <a href="#shell">shell</a></p>
+      </div>
+
+      <div class="hero-photo">
+        <div class="frame" id="photo-frame">
+          <span class="ring r1"></span><span class="ring r2"></span>
+          <div class="avatar">
+            <img src="assets/dhanyasri.jpg" alt="Portrait of Dhanyasri Manne" width="1500" height="2000" />
+            <div class="scan"></div>
+          </div>
+          <span class="online-dot" title="online"></span>
+        </div>
+        <div class="photo-tag mono">
+          <span><span class="acc">●</span> identity.verified</span>
+          <span class="dim">senior_software_engineer</span>
+        </div>
+        <span class="float-chip mono f1">python</span>
+        <span class="float-chip mono f2">react.js</span>
+        <span class="float-chip mono f3">docker</span>
+        <span class="float-chip mono f4">RAG · LLMs</span>
+      </div>
+    </section>
+
+    <!-- ============ METRICS ============ -->
+    <section id="metrics" class="container section">
+      <div class="sec-head">
+        <span class="sec-path mono">~/metrics</span>
+        <h2>Impact, <span class="dim">measured.</span></h2>
+        <p class="sec-sub">Live dashboard of outcomes shipped — straight from production.</p>
+      </div>
+
+      <div class="dash">
+        <div class="tile big">
+          <div class="tile-top mono"><span>incidents.handled</span><span class="badge ok">healthy</span></div>
+          <div class="num"><span data-count="2000">0</span>+</div>
+          <p>incidents coordinated as Shift Lead, alongside <b><span data-count="800">0</span>+ tasks</b> — keeping production stable and available.</p>
+          <svg class="heartbeat" viewBox="0 0 400 60" preserveAspectRatio="none"><path d="M0 30 H120 L135 30 L145 8 L158 52 L170 20 L180 30 H260 L272 30 L282 12 L294 48 L304 30 H400"/></svg>
+        </div>
+        <div class="tile">
+          <div class="tile-top mono"><span>ops.overhead</span><span class="badge down">▼</span></div>
+          <div class="num"><span data-count="35">0</span>%</div>
+          <p>repetitive operational overhead eliminated for a 50+ member engineering org.</p>
+          <div class="bar"><span style="--w:35%"></span></div>
+        </div>
+        <div class="tile">
+          <div class="tile-top mono"><span>manual.validation</span><span class="badge down">▼</span></div>
+          <div class="num"><span data-count="40">0</span>%</div>
+          <p>manual VM validation effort reclaimed with Python automation on Nutanix.</p>
+          <div class="bar"><span style="--w:40%"></span></div>
+        </div>
+        <div class="tile">
+          <div class="tile-top mono"><span>mttr</span><span class="badge down">▼</span></div>
+          <div class="num"><span data-count="25">0</span>%</div>
+          <p>faster mean resolution time using ServiceNow &amp; Splunk monitoring.</p>
+          <div class="bar"><span style="--w:25%"></span></div>
+        </div>
+        <div class="tile">
+          <div class="tile-top mono"><span>infra.utilization</span><span class="badge up">▲</span></div>
+          <div class="num"><span data-count="20">0</span>%</div>
+          <p>improvement through Nutanix administration &amp; VM migration.</p>
+          <div class="bar"><span style="--w:20%"></span></div>
+        </div>
+        <div class="tile">
+          <div class="tile-top mono"><span>rag.accuracy</span><span class="badge up">▲</span></div>
+          <div class="num"><span data-count="20">0</span>%</div>
+          <p>domain-specific accuracy boost from a LangChain + FAISS RAG pipeline.</p>
+          <div class="bar"><span style="--w:20%"></span></div>
+        </div>
+        <div class="tile">
+          <div class="tile-top mono"><span>promotion.eta</span><span class="badge ok">fast-track</span></div>
+          <div class="num"><span data-count="8">0</span> mo</div>
+          <p>from Graduate Engineer Trainee to Shift Lead.</p>
+          <div class="bar"><span style="--w:66%"></span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section id="experience" class="container section">
+      <div class="sec-head">
+        <span class="sec-path mono">~/experience $ git log --graph --career</span>
+        <h2>Career, <span class="dim">as a commit history.</span></h2>
+      </div>
+
+      <div class="gitlog">
+        <article class="commit reveal">
+          <div class="graph"><span class="dot head"></span></div>
+          <div class="commit-body">
+            <div class="commit-meta mono">
+              <span class="hash">commit 7e2a9f1</span>
+              <span class="ref head-ref">HEAD → main</span>
+              <span class="ref tag">v2.0</span>
+              <span class="date">Jul 2025 – Present</span>
+            </div>
+            <h3>Senior Software Engineer I <span class="at">@ John Deere, Pune</span></h3>
+            <ul>
+              <li>Contributed to the development of <b>GSSO Central</b>, an internal developer portal consolidating tools and resources for Windows, Linux, Storage, and Infrastructure teams, simplifying cross-team access to operational applications.</li>
+              <li>Developed full-stack features using <b>Python, React.js, and REST APIs</b>, integrating <b>Okta-based authentication</b> and AI-powered capabilities for automated incident and task summarization.</li>
+              <li>Supported application deployment through <b>CaaS</b> using <b>Docker and Kubernetes</b>, leveraging <b>GitHub CI/CD pipelines</b> to streamline build, integration, and deployment workflows.</li>
+              <li>Built Python automation tools and microservices, eliminating <b>35%</b> of repetitive operational overhead for a <b>50+ member</b> engineering organization.</li>
+              <li>Balanced hands-on development with <b>shift lead responsibilities</b>, handling and coordinating operational workflows involving <b>800+ tasks and 2,000+ incidents</b>, while contributing to production stability and system availability.</li>
+            </ul>
+            <div class="tags mono"><span>python</span><span>react.js</span><span>rest-apis</span><span>okta</span><span>docker</span><span>kubernetes</span><span>ci/cd</span><span>caas</span><span>ai</span></div>
+          </div>
+        </article>
+
+        <article class="commit reveal">
+          <div class="graph"><span class="dot merge"></span></div>
+          <div class="commit-body">
+            <div class="commit-meta mono">
+              <span class="hash">commit 4c81d0b</span>
+              <span class="ref merge-ref">merge: promoted → shift-lead</span>
+              <span class="date">within 8 months</span>
+            </div>
+            <h3 class="small">Promoted to Shift Lead <span class="at">— within 8 months</span></h3>
+          </div>
+        </article>
+
+        <article class="commit reveal">
+          <div class="graph"><span class="dot"></span></div>
+          <div class="commit-body">
+            <div class="commit-meta mono">
+              <span class="hash">commit 19b3e6a</span>
+              <span class="ref tag">v1.0</span>
+              <span class="date">Jul 2024 – Jul 2025</span>
+            </div>
+            <h3>Graduate Engineer Trainee <span class="at">@ John Deere, Pune</span></h3>
+            <ul>
+              <li>Engineered <b>Python-based automation</b> to evaluate VM resource efficiency across <b>Nutanix</b> clusters, reclaiming <b>40%</b> of manual validation effort.</li>
+              <li>Executed <b>Nutanix platform administration</b> and <b>VM migration</b> activities, improving infrastructure utilization by <b>20%</b>.</li>
+              <li>Leveraged <b>ServiceNow and Splunk</b> for production incident monitoring, troubleshooting, and resolution, reducing mean resolution time by <b>25%</b>. Promoted to <b>Shift Lead within 8 months</b>.</li>
+            </ul>
+            <div class="tags mono"><span>python</span><span>nutanix</span><span>vm-migration</span><span>servicenow</span><span>splunk</span></div>
+          </div>
+        </article>
+
+        <article class="commit reveal">
+          <div class="graph"><span class="dot root"></span></div>
+          <div class="commit-body">
+            <div class="commit-meta mono">
+              <span class="hash">commit 0a1f2c3</span>
+              <span class="ref init">initial commit</span>
+              <span class="date">Jun 2020 – May 2024</span>
+            </div>
+            <h3>Bachelor of Technology in Information Technology</h3>
+            <p class="edu">Anna University – Madras Institute of Technology, Chennai, Tamil Nadu · <b>CGPA: 8.5 / 10.0</b></p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section id="projects" class="container section">
+      <div class="sec-head">
+        <span class="sec-path mono">~/projects $ kubectl get services</span>
+        <h2>Projects, <span class="dim">running in production.</span></h2>
+        <p class="sec-sub">Each card ships with a tiny interactive demo. Go ahead — poke them.</p>
+      </div>
+
+      <div class="svc-table mono" role="table">
+        <div class="svc-row head" role="row"><span>NAME</span><span>STATUS</span><span>IMPACT</span><span>AGE</span></div>
+        <a href="#p-portal" class="svc-row" role="row"><span>server-storage-portal</span><span class="ok">● Running</span><span>-30% search time</span><span>Feb–Apr 2026</span></a>
+        <a href="#p-vmscalar" class="svc-row" role="row"><span>vmscalar</span><span class="ok">● Running</span><span>-40% manual monitoring</span><span>Jul 2024–Jul 2025</span></a>
+        <a href="#p-rag" class="svc-row" role="row"><span>llm-rag-guard</span><span class="ok">● Running</span><span>+20% accuracy</span><span>Jan–Apr 2024</span></a>
+      </div>
+
+      <div class="projects">
+        <!-- Portal -->
+        <article class="project reveal" id="p-portal">
+          <div class="p-info">
+            <div class="p-meta mono"><span class="ok">● healthy</span><span>Feb 2026 – April 2026</span></div>
+            <h3>Server Storage Team Portal</h3>
+            <p>Launched a full-stack internal portal consolidating runbooks and tooling for a <b>50+ member</b> team, slashing average search time by <b>30%</b>. Integrated containerized delivery via <b>Docker</b>, <b>Nginx</b>, and automated <b>CI/CD pipelines</b>.</p>
+            <div class="tags mono"><span>full-stack</span><span>docker</span><span>nginx</span><span>ci/cd</span></div>
+          </div>
+          <div class="p-demo">
+            <div class="demo-head mono"><span class="dots"><i></i><i></i><i></i></span>portal://storage-team/tools <span class="dim">— illustrative demo</span></div>
+            <div class="demo-body">
+              <div class="rb-searchbar">
+                <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+                <input id="rb-search" class="mono" type="text" placeholder="search tools… try “nutanix” or “upgrade”" autocomplete="off" />
+                <kbd class="mono">/</kbd>
+              </div>
+              <div class="rb-cats mono" id="rb-cats"></div>
+              <div id="rb-results" class="tool-grid"></div>
+              <div class="mono rb-foot"><span id="rb-time">0 tools</span><span class="acc">⚡ 30% faster search</span></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- VMScalar -->
+        <article class="project reveal" id="p-vmscalar">
+          <div class="p-info">
+            <div class="p-meta mono"><span class="ok">● healthy</span><span>Jul 2024 – Jul 2025</span></div>
+            <h3>VM Efficiency Analyzer <span class="dim">(VMScalar)</span></h3>
+            <p>Programmed a <b>Python-driven suite</b> to audit VM utilization across <b>vSphere</b> infrastructure, displacing <b>40%</b> of manual monitoring while surfacing real-time <b>CPU, memory, and disk</b> dashboards via <b>REST APIs</b>.</p>
+            <p>Automated <b>resource scaling and configuration propagation</b>, compressing update turnaround by <b>30%</b> and neutralizing manual-error exposure.</p>
+            <div class="tags mono"><span>python</span><span>vsphere</span><span>rest-apis</span><span>automation</span></div>
+          </div>
+          <div class="p-demo">
+            <div class="demo-head mono"><span class="dots"><i></i><i></i><i></i></span>vmscalar://cluster-01 <span class="dim">— illustrative demo</span></div>
+            <div class="demo-body">
+              <div id="vm-grid" class="vm-grid mono"></div>
+              <button class="btn small mono" id="vm-scale">▶ run auto-scale</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- RAG -->
+        <article class="project reveal" id="p-rag">
+          <div class="p-info">
+            <div class="p-meta mono"><span class="ok">● healthy</span><span>Jan 2024 – Apr 2024</span></div>
+            <h3>LLM Hallucination Reduction using RAG</h3>
+            <p>Architected a <b>RAG pipeline</b> harnessing <b>LangChain</b> and <b>FAISS</b>, boosting domain-specific accuracy by <b>20%</b>. Fused <b>semantic vector search</b>, <b>prompt engineering</b>, and <b>context injection</b> to suppress hallucinations in <b>GPT-based</b> outputs.</p>
+            <div class="tags mono"><span>langchain</span><span>faiss</span><span>llms</span><span>prompt-engineering</span></div>
+          </div>
+          <div class="p-demo">
+            <div class="demo-head mono"><span class="dots"><i></i><i></i><i></i></span>chat://ops-assistant <span class="dim">— illustrative demo</span></div>
+            <div class="chat" id="chat">
+              <div class="chat-head">
+                <span class="bot-av">✦</span>
+                <span class="who"><b>Ops Assistant</b><small class="mono" id="chat-mode">GPT + LangChain + FAISS knowledge base</small></span>
+                <button class="rag-switch mono" id="rag-switch" aria-pressed="true" title="Toggle retrieval">
+                  <span class="lbl">RAG <b id="rag-state">ON</b></span><span class="sw"></span>
+                </button>
+              </div>
+              <div class="chat-log" id="chat-log" aria-live="polite"></div>
+              <div class="chat-sugg" id="chat-sugg"></div>
+              <form class="chat-input" id="chat-form">
+                <input id="chat-in" type="text" placeholder="Ask the assistant…" autocomplete="off" aria-label="Ask the assistant" />
+                <button type="submit" aria-label="Send">↑</button>
+              </form>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ STACK ============ -->
+    <section id="stack" class="container section">
+      <div class="sec-head">
+        <span class="sec-path mono">~/stack $ cat stack.yaml</span>
+        <h2>Tech stack, <span class="dim">wired to real work.</span></h2>
+        <p class="sec-sub">Click any skill to trace where it was used.</p>
+      </div>
+      <div class="stack-wrap">
+        <div class="stack mono" id="stack-groups"></div>
+        <aside class="trace mono" id="trace">
+          <div class="trace-head">$ trace <span id="trace-skill" class="acc">--skill</span></div>
+          <div id="trace-body" class="trace-body dim">select a skill to see where it shipped →</div>
+        </aside>
+      </div>
+
+      <div class="creds">
+        <div class="cred reveal">
+          <div class="cred-icon mono">AWS</div>
+          <div><h4>AWS Certified Cloud Practitioner</h4><p class="mono dim">issued · May 2026</p></div>
+        </div>
+        <div class="cred reveal">
+          <div class="cred-icon mono">NCA</div>
+          <div><h4>Nutanix Certified Associate 6</h4><p class="mono dim">issued · October 2025</p></div>
+        </div>
+        <div class="cred reveal">
+          <div class="cred-icon mono">8.5</div>
+          <div><h4>B.Tech, Information Technology</h4><p class="mono dim">MIT, Anna University · CGPA 8.5 / 10.0</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SHELL ============ -->
+    <section id="shell" class="container section">
+      <div class="sec-head">
+        <span class="sec-path mono">~/shell</span>
+        <h2>Prefer the terminal? <span class="dim">So do I.</span></h2>
+        <p class="sec-sub">An interactive shell into my profile. Type <code>help</code> to begin.</p>
+      </div>
+      <div class="term" id="term">
+        <div class="term-head mono"><span class="dots"><i></i><i></i><i></i></span>dhanyasri@portfolio: ~ <span class="dim">— zsh</span></div>
+        <div class="term-body mono" id="term-body">
+          <div id="term-out"></div>
+          <div class="term-line"><span class="prompt">dhanyasri@portfolio<span class="dim">:</span><span class="acc2">~</span><span class="dim">$</span></span><input id="term-in" type="text" autocomplete="off" spellcheck="false" aria-label="Terminal input" /></div>
+        </div>
+        <div class="term-sugg mono" id="term-sugg"></div>
+      </div>
+    </section>
+
+    <!-- ============ OFF DUTY ============ -->
+    <section id="offduty" class="container section">
+      <div class="sec-head">
+        <span class="sec-path mono">~/home $ ps aux --off-duty</span>
+        <h2>Beyond the code, <span class="dim">background processes.</span></h2>
+        <p class="sec-sub">What keeps the creative loop running when the pager is quiet.</p>
+      </div>
+
+      <div class="procs">
+        <div class="proc reveal" data-proc="dance">
+          <div class="proc-top mono"><span>PID 101</span><span class="ok">running</span></div>
+          <div class="proc-art art-dance"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          <h4>Dancing</h4>
+          <p class="mono dim">rhythm.service — moves to the beat, resets the mind</p>
+        </div>
+        <div class="proc reveal" data-proc="sketch">
+          <div class="proc-top mono"><span>PID 102</span><span class="ok">running</span></div>
+          <div class="proc-art art-sketch"><svg viewBox="0 0 120 60"><path d="M5 45 C 20 5, 35 5, 45 30 S 70 55, 80 25 S 105 5, 115 35"/></svg></div>
+          <h4>Sketching</h4>
+          <p class="mono dim">canvas.draw() — pencil, paper, no undo button</p>
+        </div>
+        <div class="proc reveal" data-proc="podcast">
+          <div class="proc-top mono"><span>PID 103</span><span class="ok">running</span></div>
+          <div class="proc-art art-wave"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          <h4>Listening to Podcasts</h4>
+          <p class="mono dim">audio.stream — always learning, one episode at a time</p>
+        </div>
+        <div class="proc reveal" data-proc="movies">
+          <div class="proc-top mono"><span>PID 104</span><span class="ok">running</span></div>
+          <div class="proc-art art-film"><div class="reel"></div></div>
+          <h4>Watching Movies</h4>
+          <p class="mono dim">render.frames — stories at 24fps</p>
+        </div>
+        <div class="proc reveal" data-proc="books">
+          <div class="proc-top mono"><span>PID 105</span><span class="ok">running</span></div>
+          <div class="proc-art art-book"><div class="book"><span></span><span></span><span></span></div></div>
+          <h4>Reading Books</h4>
+          <p class="mono dim">cat ./books/* — one page at a time</p>
+        </div>
+      </div>
+
+      <div class="locales">
+        <div class="locales-head mono"><span class="dim">$ locale -a</span> <span class="acc">4 languages spoken</span></div>
+        <div class="locale-grid">
+          <button class="locale" data-hello="Hello"><span class="script">Hello</span><span class="mono">en · English</span></button>
+          <button class="locale" data-hello="வணக்கம்"><span class="script">வணக்கம்</span><span class="mono">ta · Tamil</span></button>
+          <button class="locale" data-hello="నమస్కారం"><span class="script">నమస్కారం</span><span class="mono">te · Telugu</span></button>
+          <button class="locale" data-hello="नमस्ते"><span class="script">नमस्ते</span><span class="mono">hi · Hindi</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="container section">
+      <div class="sec-head">
+        <span class="sec-path mono">~/contact $ ticket --new</span>
+        <h2>Let's build something. <span class="dim">Open a ticket.</span></h2>
+      </div>
+      <div class="contact-grid">
+        <form class="ticket" id="ticket">
+          <div class="ticket-head mono">
+            <span>INC<span id="inc-no">0000000</span></span>
+            <span class="badge ok">priority: P1 — opportunity</span>
+          </div>
+          <label class="mono">caller<input name="name" type="text" placeholder="Your name" required /></label>
+          <label class="mono">short_description<input name="subject" type="text" placeholder="e.g. Senior Software Engineer role at …" required /></label>
+          <label class="mono">description<textarea name="message" rows="4" placeholder="Tell me about the role or idea…"></textarea></label>
+          <button class="btn primary mono" type="submit">submit ticket → opens your email</button>
+        </form>
+        <div class="contact-card">
+          <div class="c-row with-copy">
+            <span class="mono dim">email</span>
+            <a href="mailto:Mannedhanyasri@gmail.com">Mannedhanyasri@gmail.com</a>
+            <button class="copy-btn" type="button" data-copy="Mannedhanyasri@gmail.com" data-label="email" aria-label="Copy email" title="Copy email">
+              <svg class="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg>
+              <svg class="i-check" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>
+            </button>
+          </div>
+          <div class="c-row with-copy">
+            <span class="mono dim">phone</span>
+            <a href="tel:+919884068889">+919884068889</a>
+            <button class="copy-btn" type="button" data-copy="+919884068889" data-label="phone number" aria-label="Copy phone number" title="Copy phone number">
+              <svg class="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg>
+              <svg class="i-check" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>
+            </button>
+          </div>
+          <div class="c-row"><span class="mono dim">location</span><span>Pune, Maharashtra</span></div>
+          <a class="c-row" href="https://github.com/Dhanyasri-Manne" target="_blank" rel="noopener"><span class="mono dim">github</span><span>github.com/Dhanyasri-Manne ↗</span></a>
+          <a class="c-row" href="https://www.linkedin.com/in/dhanyasri-manne-814280247" target="_blank" rel="noopener"><span class="mono dim">linkedin</span><span>linkedin.com/in/dhanyasri-manne ↗</span></a>
+          <a class="c-row" href="assets/Dhanyasri-Manne-Resume.pdf" download><span class="mono dim">resume</span><span>Download PDF ↓</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container footer mono">
+    <span><span class="acc">●</span> all systems operational</span>
+    <span class="dim">designed &amp; built by Dhanyasri Manne · HTML/CSS/JS · deployed on GitHub Pages</span>
+    <span class="dim">© <span id="year"></span></span>
+  </footer>
+
+  <!-- ============ COMMAND PALETTE ============ -->
+  <div class="overlay" id="palette" hidden>
+    <div class="palette" role="dialog" aria-label="Command palette">
+      <input id="palette-in" class="mono" type="text" placeholder="Type a command or section…" autocomplete="off" />
+      <ul id="palette-list" class="mono"></ul>
+      <div class="palette-foot mono dim">↑↓ navigate · ↵ select · esc close</div>
+    </div>
+  </div>
+
+  <!-- ============ 30s RECRUITER VIEW ============ -->
+  <div class="overlay" id="tldr" hidden>
+    <div class="tldr" role="dialog" aria-label="30-second recruiter view">
+      <button class="close" id="tldr-close" aria-label="Close">✕</button>
+      <div class="tldr-top">
+        <img src="assets/dhanyasri.jpg" alt="Dhanyasri Manne" />
+        <div>
+          <span class="mono dim">⚡ 30-second view</span>
+          <h3>Dhanyasri Manne</h3>
+          <p class="mono acc">Senior Software Engineer I · John Deere · Pune</p>
+        </div>
+      </div>
+      <dl class="tldr-grid">
+        <dt class="mono">experience</dt><dd>2+ years · GET → Shift Lead (8 mo) → Senior SE I</dd>
+        <dt class="mono">core</dt><dd>Python, React.js, REST APIs, SQL, PostgreSQL/MySQL</dd>
+        <dt class="mono">ai/ml</dt><dd>RAG, LangChain, FAISS, Prompt Engineering, LLMs</dd>
+        <dt class="mono">devops</dt><dd>AWS, Docker, Kubernetes, Nginx, CI/CD, CaaS</dd>
+        <dt class="mono">infra</dt><dd>VMware vSphere, Nutanix, VM Migration</dd>
+        <dt class="mono">impact</dt><dd>−35% ops overhead · −40% manual validation · −25% MTTR · 2,000+ incidents led</dd>
+        <dt class="mono">certs</dt><dd>AWS Cloud Practitioner · Nutanix Certified Associate 6</dd>
+        <dt class="mono">education</dt><dd>B.Tech IT, MIT – Anna University · CGPA 8.5</dd>
+        <dt class="mono">speaks</dt><dd>English · Tamil · Telugu · Hindi</dd>
+      </dl>
+      <div class="cta">
+        <a class="btn primary mono" href="mailto:Mannedhanyasri@gmail.com">✉ email me</a>
+        <a class="btn mono" href="assets/Dhanyasri-Manne-Resume.pdf" download>↓ resume.pdf</a>
+        <a class="btn mono" href="https://www.linkedin.com/in/dhanyasri-manne-814280247" target="_blank" rel="noopener">linkedin ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast mono" id="toast"></div>
+  <canvas id="confetti" aria-hidden="true"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
